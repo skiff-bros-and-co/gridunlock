@@ -43,42 +43,42 @@
       "last_modified": "2026-11-04T12:32:54Z",
       "resolved": "github:NixOS/nixpkgs/13e53762c5afaf384d4614e94527a9ccfafe41d0?lastModified=1793795574&narHash=sha256-pgG%2FCO%2Btxdf2sA2z6DsM%2B2G3F9ajfIp%2F3BMC4wfKMDY%3D"
     },
-    "nodejs@24.21.0": {
-      "last_modified": "2026-11-04T12:32:54Z",
-      "plugin_version": "0.0.5",
-      "resolved": "github:NixOS/nixpkgs/13e53762c5afaf384d4614e94527a9ccfafe41d0#nodejs",
+    "nodejs@26.15.1": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "plugin_version": "0.0.6",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#nodejs",
       "source": "devbox-search",
-      "version": "24.21.0",
+      "version": "26.15.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/i376rizbw75rswsg2qlk47wj4zz3biqq-nodejs-24.21.0",
+              "path": "/nix/store/38zxpgf3xgsgr3hayqaaf983zx3hipg7-nodejs-26.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/i376rizbw75rswsg2qlk47wj4zz3biqq-nodejs-24.21.0"
+          "store_path": "/nix/store/38zxpgf3xgsgr3hayqaaf983zx3hipg7-nodejs-26.15.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/6vlx51wp6rjcsb1gcx54hfb7ndf3k2h8-nodejs-24.21.0",
+              "path": "/nix/store/8r6ppkrkv9q5pdfh69fns6rr5kf7r7vf-nodejs-26.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/6vlx51wp6rjcsb1gcx54hfb7ndf3k2h8-nodejs-24.21.0"
+          "store_path": "/nix/store/8r6ppkrkv9q5pdfh69fns6rr5kf7r7vf-nodejs-26.15.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/j1j9b0w3mhpccdli73ycj5w7nf6fkzqz-nodejs-24.21.0",
+              "path": "/nix/store/qf5ycki3zv1d7w8irfwjz6jps6cwnvh9-nodejs-26.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/j1j9b0w3mhpccdli73ycj5w7nf6fkzqz-nodejs-24.21.0"
+          "store_path": "/nix/store/qf5ycki3zv1d7w8irfwjz6jps6cwnvh9-nodejs-26.15.1"
         }
       }
     }
