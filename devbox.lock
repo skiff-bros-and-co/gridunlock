@@ -40,12 +40,12 @@
       }
     },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-11-04T12:32:54Z",
-      "resolved": "github:NixOS/nixpkgs/13e53762c5afaf384d4614e94527a9ccfafe41d0?lastModified=1793795574&narHash=sha256-pgG%2FCO%2Btxdf2sA2z6DsM%2B2G3F9ajfIp%2F3BMC4wfKMDY%3D"
+      "last_modified": "2026-12-15T06:00:05Z",
+      "resolved": "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca?lastModified=1797314405&narHash=sha256-2VVwU8LVi3pCaTKz7EF8w75z%2FH5ATOS0bn8xeiRgv70%3D"
     },
     "nodejs@24.21.0": {
       "last_modified": "2026-11-04T12:32:54Z",
-      "plugin_version": "0.0.5",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/13e53762c5afaf384d4614e94527a9ccfafe41d0#nodejs",
       "source": "devbox-search",
       "version": "24.21.0",
